@@ -1,0 +1,55 @@
+# DevGuardian Configuration with Authentication, OTP, and Rate Limiting Testing
+# Copy relevant sections to your devguardian.yaml
+
+project_name: my-project
+version: 1.0.0
+
+backend:
+  base_url: http://127.0.0.1:8000/
+  
+  # Authentication Workflow Testing
+  auth_workflow:
+    enabled: true
+    login_endpoint: "/api/auth/login"
+    signup_endpoint: "/api/auth/signup"
+    logout_endpoint: "/api/auth/logout"
+    test_signup: true
+    test_login: true
+    test_logout: true
+    test_full_workflow: true  # Tests complete flow: signup -> login -> logout
+  
+  # OTP Testing with Yopmail
+  otp:
+    enabled: true
+    signup_endpoint: "/api/auth/signup"  # Endpoint that sends OTP
+    verify_otp_endpoint: "/api/auth/verify-otp"
+    resend_otp_endpoint: "/api/auth/resend-otp"  # Optional
+    email_timeout: 60  # Seconds to wait for OTP email
+    use_yopmail: true  # Use Yopmail disposable email service
+  
+  # Rate Limiting Testing
+  rate_limiting:
+    enabled: true
+    test_endpoints:
+      - "/api/users"
+      - "/api/posts"
+      - "/api/auth/login"
+    expected_limits:
+      "/api/users": 100  # Expected limit: 100 requests per window
+      "/api/posts": 50
+      "/api/auth/login": 10  # Login should have stricter limits
+    test_recovery: true  # Test if rate limit recovers after waiting
+
+frontend:
+  base_url: http://127.0.0.1:8000/
+  routes:
+    - "/"
+    - "/login"
+    - "/dashboard"
+
+ai:
+  enabled: true
+  provider: "openai"
+  api_key: "${OPENAI_API_KEY}"
+  model: "gpt-3.5-turbo"
+

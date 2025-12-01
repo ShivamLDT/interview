@@ -1,0 +1,41 @@
+# Minimal DevGuardian Configuration
+# Only specify what's essential - everything else auto-discovers!
+
+project_name: my-project
+version: 1.0.0
+
+# Backend - Just the base URL! Discovery is automatic.
+backend:
+  base_url: http://127.0.0.1:8000/
+  # Optional: Only add if you need custom paths or headers
+  # discovery:
+  #   custom_paths:
+  #     - "/custom/endpoint"
+  # headers:
+  #   "Authorization": "Bearer token"
+
+# Frontend - Just the base URL and routes you want to test!
+frontend:
+  base_url: http://127.0.0.1:8000/
+  routes:
+    - "/"
+    - "/login"
+    - "/dashboard"
+  # Optional: Add baseline images if you have them
+  # baseline_images:
+  #   "/": "/path/to/homepage.png"
+
+# AI (optional - only if you want AI-powered schema inference)
+ai:
+  enabled: true
+  provider: "openai"
+  api_key: "${OPENAI_API_KEY}"
+  model: "gpt-3.5-turbo"
+
+# That's it! Everything else uses smart defaults.
+# DevGuardian will:
+# - Auto-discover all API endpoints
+# - Auto-detect schemas
+# - Generate test cases automatically
+# - Create baselines on first run
+

@@ -1,0 +1,6 @@
+project_name: my-project
+version: 1.0.0
+backend:
+  base_url: http://localhost:8000
+frontend:
+  base_url: http://localhost:3000

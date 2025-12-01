@@ -1,0 +1,1413 @@
+{
+  "nodes": {
+    "GET|/search/": {
+      "method": "GET",
+      "path": "/search/",
+      "full_url": "http://127.0.0.1:8000/search/",
+      "endpoint_id": null,
+      "folder": "Blogapp",
+      "auth_required": false,
+      "creates_resource": false,
+      "resource_type": "search",
+      "dependencies": [],
+      "dependents": []
+    },
+    "GET|/about_us/": {
+      "method": "GET",
+      "path": "/about_us/",
+      "full_url": "http://127.0.0.1:8000/about_us/",
+      "endpoint_id": null,
+      "folder": "Blogapp",
+      "auth_required": false,
+      "creates_resource": false,
+      "resource_type": "about_u",
+      "dependencies": [],
+      "dependents": []
+    },
+    "GET|": {
+      "method": "GET",
+      "path": "",
+      "full_url": "http://127.0.0.1:8000",
+      "endpoint_id": null,
+      "folder": "Blogapp",
+      "auth_required": false,
+      "creates_resource": false,
+      "resource_type": null,
+      "dependencies": [],
+      "dependents": []
+    },
+    "GET|/article/<int:pk>": {
+      "method": "GET",
+      "path": "/article/<int:pk>",
+      "full_url": "http://127.0.0.1:8000/article/1",
+      "endpoint_id": null,
+      "folder": "Blogapp",
+      "auth_required": false,
+      "creates_resource": false,
+      "resource_type": "article",
+      "dependencies": [],
+      "dependents": []
+    },
+    "GET|/home/": {
+      "method": "GET",
+      "path": "/home/",
+      "full_url": "http://127.0.0.1:8000/home/",
+      "endpoint_id": null,
+      "folder": "Blogapp",
+      "auth_required": false,
+      "creates_resource": false,
+      "resource_type": "home",
+      "dependencies": [],
+      "dependents": []
+    },
+    "GET|/post/": {
+      "method": "GET",
+      "path": "/post/",
+      "full_url": "http://127.0.0.1:8000/post/",
+      "endpoint_id": null,
+      "folder": "Blogapp",
+      "auth_required": false,
+      "creates_resource": false,
+      "resource_type": "post",
+      "dependencies": [],
+      "dependents": []
+    },
+    "GET|/update/<int:pk>": {
+      "method": "GET",
+      "path": "/update/<int:pk>",
+      "full_url": "http://127.0.0.1:8000/update/1",
+      "endpoint_id": null,
+      "folder": "Blogapp",
+      "auth_required": false,
+      "creates_resource": false,
+      "resource_type": "update",
+      "dependencies": [],
+      "dependents": []
+    },
+    "GET|/delete/<int:pk>/remove": {
+      "method": "GET",
+      "path": "/delete/<int:pk>/remove",
+      "full_url": "http://127.0.0.1:8000/delete/1/remove",
+      "endpoint_id": null,
+      "folder": "Blogapp",
+      "auth_required": false,
+      "creates_resource": false,
+      "resource_type": "remove",
+      "dependencies": [],
+      "dependents": []
+    },
+    "GET|/like/<int:pk>": {
+      "method": "GET",
+      "path": "/like/<int:pk>",
+      "full_url": "http://127.0.0.1:8000/like/1",
+      "endpoint_id": null,
+      "folder": "Blogapp",
+      "auth_required": false,
+      "creates_resource": false,
+      "resource_type": "like",
+      "dependencies": [],
+      "dependents": []
+    },
+    "GET|/password/": {
+      "method": "GET",
+      "path": "/password/",
+      "full_url": "http://127.0.0.1:8000/password/",
+      "endpoint_id": null,
+      "folder": "membersapp",
+      "auth_required": false,
+      "creates_resource": false,
+      "resource_type": "password",
+      "dependencies": [],
+      "dependents": []
+    },
+    "GET|/register/": {
+      "method": "GET",
+      "path": "/register/",
+      "full_url": "http://127.0.0.1:8000/register/",
+      "endpoint_id": null,
+      "folder": "membersapp",
+      "auth_required": false,
+      "creates_resource": false,
+      "resource_type": "register",
+      "dependencies": [],
+      "dependents": []
+    },
+    "GET|/login/": {
+      "method": "GET",
+      "path": "/login/",
+      "full_url": "http://127.0.0.1:8000/login/",
+      "endpoint_id": null,
+      "folder": "membersapp",
+      "auth_required": false,
+      "creates_resource": false,
+      "resource_type": "login",
+      "dependencies": [],
+      "dependents": []
+    },
+    "GET|/change_password/": {
+      "method": "GET",
+      "path": "/change_password/",
+      "full_url": "http://127.0.0.1:8000/change_password/",
+      "endpoint_id": null,
+      "folder": "membersapp",
+      "auth_required": false,
+      "creates_resource": false,
+      "resource_type": "change_password",
+      "dependencies": [],
+      "dependents": []
+    },
+    "GET|/create-profile/": {
+      "method": "GET",
+      "path": "/create-profile/",
+      "full_url": "http://127.0.0.1:8000/create-profile/",
+      "endpoint_id": null,
+      "folder": "membersapp",
+      "auth_required": false,
+      "creates_resource": false,
+      "resource_type": "create-profile",
+      "dependencies": [],
+      "dependents": []
+    },
+    "GET|/logout_user/": {
+      "method": "GET",
+      "path": "/logout_user/",
+      "full_url": "http://127.0.0.1:8000/logout_user/",
+      "endpoint_id": null,
+      "folder": "membersapp",
+      "auth_required": false,
+      "creates_resource": false,
+      "resource_type": "logout_user",
+      "dependencies": [],
+      "dependents": []
+    },
+    "GET|/Edit_Profile/": {
+      "method": "GET",
+      "path": "/Edit_Profile/",
+      "full_url": "http://127.0.0.1:8000/Edit_Profile/",
+      "endpoint_id": null,
+      "folder": "membersapp",
+      "auth_required": false,
+      "creates_resource": false,
+      "resource_type": "edit_profile",
+      "dependencies": [],
+      "dependents": []
+    },
+    "GET|/<int:pk>/edit_profile_page": {
+      "method": "GET",
+      "path": "/<int:pk>/edit_profile_page",
+      "full_url": "http://127.0.0.1:8000/1/edit_profile_page",
+      "endpoint_id": null,
+      "folder": "membersapp",
+      "auth_required": false,
+      "creates_resource": false,
+      "resource_type": "edit_profile_page",
+      "dependencies": [],
+      "dependents": []
+    },
+    "GET|/<int:pk>/profile/": {
+      "method": "GET",
+      "path": "/<int:pk>/profile/",
+      "full_url": "http://127.0.0.1:8000/1/profile/",
+      "endpoint_id": null,
+      "folder": "membersapp",
+      "auth_required": false,
+      "creates_resource": false,
+      "resource_type": "profile",
+      "dependencies": [],
+      "dependents": []
+    }
+  },
+  "code_structure": {
+    "code|manage.py|main": {
+      "chunk_type": "code",
+      "file_path": "manage.py",
+      "class_name": null,
+      "function_name": "main",
+      "imports": [
+        "os",
+        "sys",
+        "django.core.management"
+      ],
+      "line_start": 7,
+      "line_end": 18,
+      "metadata": {
+        "framework": "django"
+      }
+    },
+    "code|Blogapp\\admin.py|PostAdmin": {
+      "chunk_type": "code",
+      "file_path": "Blogapp\\admin.py",
+      "class_name": "PostAdmin",
+      "function_name": null,
+      "imports": [
+        "django.contrib",
+        "models"
+      ],
+      "line_start": 8,
+      "line_end": 10,
+      "metadata": {
+        "framework": "django"
+      }
+    },
+    "code|Blogapp\\admin.py|Media": {
+      "chunk_type": "code",
+      "file_path": "Blogapp\\admin.py",
+      "class_name": "Media",
+      "function_name": null,
+      "imports": [
+        "django.contrib",
+        "models"
+      ],
+      "line_start": 9,
+      "line_end": 10,
+      "metadata": {
+        "framework": "django"
+      }
+    },
+    "model|Blogapp\\apps.py|BlogappConfig": {
+      "chunk_type": "model",
+      "file_path": "Blogapp\\apps.py",
+      "class_name": "BlogappConfig",
+      "function_name": null,
+      "imports": [
+        "django.apps"
+      ],
+      "line_start": 4,
+      "line_end": 6,
+      "metadata": {
+        "framework": "django"
+      }
+    },
+    "code|Blogapp\\forms.py|PostForm": {
+      "chunk_type": "code",
+      "file_path": "Blogapp\\forms.py",
+      "class_name": "PostForm",
+      "function_name": null,
+      "imports": [
+        "django",
+        "models",
+        "models"
+      ],
+      "line_start": 7,
+      "line_end": 17,
+      "metadata": {
+        "framework": "django"
+      }
+    },
+    "code|Blogapp\\forms.py|UpdateForm": {
+      "chunk_type": "code",
+      "file_path": "Blogapp\\forms.py",
+      "class_name": "UpdateForm",
+      "function_name": null,
+      "imports": [
+        "django",
+        "models",
+        "models"
+      ],
+      "line_start": 19,
+      "line_end": 26,
+      "metadata": {
+        "framework": "django"
+      }
+    },
+    "code|Blogapp\\forms.py|Meta": {
+      "chunk_type": "code",
+      "file_path": "Blogapp\\forms.py",
+      "class_name": "Meta",
+      "function_name": null,
+      "imports": [
+        "django",
+        "models",
+        "models"
+      ],
+      "line_start": 20,
+      "line_end": 26,
+      "metadata": {
+        "framework": "django"
+      }
+    },
+    "model|Blogapp\\models.py|Category": {
+      "chunk_type": "model",
+      "file_path": "Blogapp\\models.py",
+      "class_name": "Category",
+      "function_name": null,
+      "imports": [
+        "django.db",
+        "django.contrib.auth.models",
+        "django.urls",
+        "tinymce.models"
+      ],
+      "line_start": 6,
+      "line_end": 13,
+      "metadata": {
+        "framework": "django"
+      }
+    },
+    "model|Blogapp\\models.py|Profile": {
+      "chunk_type": "model",
+      "file_path": "Blogapp\\models.py",
+      "class_name": "Profile",
+      "function_name": null,
+      "imports": [
+        "django.db",
+        "django.contrib.auth.models",
+        "django.urls",
+        "tinymce.models"
+      ],
+      "line_start": 15,
+      "line_end": 27,
+      "metadata": {
+        "framework": "django"
+      }
+    },
+    "model|Blogapp\\models.py|Post": {
+      "chunk_type": "model",
+      "file_path": "Blogapp\\models.py",
+      "class_name": "Post",
+      "function_name": null,
+      "imports": [
+        "django.db",
+        "django.contrib.auth.models",
+        "django.urls",
+        "tinymce.models"
+      ],
+      "line_start": 29,
+      "line_end": 48,
+      "metadata": {
+        "framework": "django"
+      }
+    },
+    "model|Blogapp\\models.py|__str__": {
+      "chunk_type": "model",
+      "file_path": "Blogapp\\models.py",
+      "class_name": null,
+      "function_name": "__str__",
+      "imports": [
+        "django.db",
+        "django.contrib.auth.models",
+        "django.urls",
+        "tinymce.models"
+      ],
+      "line_start": 44,
+      "line_end": 45,
+      "metadata": {
+        "framework": "django"
+      }
+    },
+    "model|Blogapp\\models.py|get_absolute_url": {
+      "chunk_type": "model",
+      "file_path": "Blogapp\\models.py",
+      "class_name": null,
+      "function_name": "get_absolute_url",
+      "imports": [
+        "django.db",
+        "django.contrib.auth.models",
+        "django.urls",
+        "tinymce.models"
+      ],
+      "line_start": 47,
+      "line_end": 48,
+      "metadata": {
+        "framework": "django"
+      }
+    },
+    "model|Blogapp\\models.py|total_likes": {
+      "chunk_type": "model",
+      "file_path": "Blogapp\\models.py",
+      "class_name": null,
+      "function_name": "total_likes",
+      "imports": [
+        "django.db",
+        "django.contrib.auth.models",
+        "django.urls",
+        "tinymce.models"
+      ],
+      "line_start": 41,
+      "line_end": 42,
+      "metadata": {
+        "framework": "django"
+      }
+    },
+    "code|Blogapp\\views.py|Aboutview": {
+      "chunk_type": "code",
+      "file_path": "Blogapp\\views.py",
+      "class_name": null,
+      "function_name": "Aboutview",
+      "imports": [
+        "django.views.generic",
+        "models",
+        "forms",
+        "django.urls",
+        "django.shortcuts",
+        "django.http",
+        "models"
+      ],
+      "line_start": 9,
+      "line_end": 10,
+      "metadata": {
+        "framework": "django"
+      }
+    },
+    "code|Blogapp\\views.py|Main": {
+      "chunk_type": "code",
+      "file_path": "Blogapp\\views.py",
+      "class_name": null,
+      "function_name": "Main",
+      "imports": [
+        "django.views.generic",
+        "models",
+        "forms",
+        "django.urls",
+        "django.shortcuts",
+        "django.http",
+        "models"
+      ],
+      "line_start": 12,
+      "line_end": 18,
+      "metadata": {
+        "framework": "django"
+      }
+    },
+    "code|Blogapp\\views.py|LikeView": {
+      "chunk_type": "code",
+      "file_path": "Blogapp\\views.py",
+      "class_name": null,
+      "function_name": "LikeView",
+      "imports": [
+        "django.views.generic",
+        "models",
+        "forms",
+        "django.urls",
+        "django.shortcuts",
+        "django.http",
+        "models"
+      ],
+      "line_start": 20,
+      "line_end": 29,
+      "metadata": {
+        "framework": "django"
+      }
+    },
+    "code|Blogapp\\views.py|Home": {
+      "chunk_type": "code",
+      "file_path": "Blogapp\\views.py",
+      "class_name": "Home",
+      "function_name": null,
+      "imports": [
+        "django.views.generic",
+        "models",
+        "forms",
+        "django.urls",
+        "django.shortcuts",
+        "django.http",
+        "models"
+      ],
+      "line_start": 31,
+      "line_end": 41,
+      "metadata": {
+        "framework": "django"
+      }
+    },
+    "code|Blogapp\\views.py|ArticleDetail": {
+      "chunk_type": "code",
+      "file_path": "Blogapp\\views.py",
+      "class_name": "ArticleDetail",
+      "function_name": null,
+      "imports": [
+        "django.views.generic",
+        "models",
+        "forms",
+        "django.urls",
+        "django.shortcuts",
+        "django.http",
+        "models"
+      ],
+      "line_start": 43,
+      "line_end": 58,
+      "metadata": {
+        "framework": "django"
+      }
+    },
+    "code|Blogapp\\views.py|Add_Post": {
+      "chunk_type": "code",
+      "file_path": "Blogapp\\views.py",
+      "class_name": "Add_Post",
+      "function_name": null,
+      "imports": [
+        "django.views.generic",
+        "models",
+        "forms",
+        "django.urls",
+        "django.shortcuts",
+        "django.http",
+        "models"
+      ],
+      "line_start": 60,
+      "line_end": 63,
+      "metadata": {
+        "framework": "django"
+      }
+    },
+    "code|Blogapp\\views.py|Update_Post": {
+      "chunk_type": "code",
+      "file_path": "Blogapp\\views.py",
+      "class_name": "Update_Post",
+      "function_name": null,
+      "imports": [
+        "django.views.generic",
+        "models",
+        "forms",
+        "django.urls",
+        "django.shortcuts",
+        "django.http",
+        "models"
+      ],
+      "line_start": 65,
+      "line_end": 72,
+      "metadata": {
+        "framework": "django"
+      }
+    },
+    "code|Blogapp\\views.py|Delete_Post": {
+      "chunk_type": "code",
+      "file_path": "Blogapp\\views.py",
+      "class_name": "Delete_Post",
+      "function_name": null,
+      "imports": [
+        "django.views.generic",
+        "models",
+        "forms",
+        "django.urls",
+        "django.shortcuts",
+        "django.http",
+        "models"
+      ],
+      "line_start": 74,
+      "line_end": 81,
+      "metadata": {
+        "framework": "django"
+      }
+    },
+    "code|Blogapp\\views.py|search": {
+      "chunk_type": "code",
+      "file_path": "Blogapp\\views.py",
+      "class_name": null,
+      "function_name": "search",
+      "imports": [
+        "django.views.generic",
+        "models",
+        "forms",
+        "django.urls",
+        "django.shortcuts",
+        "django.http",
+        "models"
+      ],
+      "line_start": 84,
+      "line_end": 88,
+      "metadata": {
+        "framework": "django"
+      }
+    },
+    "code|Blogapp\\views.py|get_context_data": {
+      "chunk_type": "code",
+      "file_path": "Blogapp\\views.py",
+      "class_name": null,
+      "function_name": "get_context_data",
+      "imports": [
+        "django.views.generic",
+        "models",
+        "forms",
+        "django.urls",
+        "django.shortcuts",
+        "django.http",
+        "models"
+      ],
+      "line_start": 47,
+      "line_end": 58,
+      "metadata": {
+        "framework": "django"
+      }
+    },
+    "code|Blogapp\\views.py|post": {
+      "chunk_type": "code",
+      "file_path": "Blogapp\\views.py",
+      "class_name": null,
+      "function_name": "post",
+      "imports": [
+        "django.views.generic",
+        "models",
+        "forms",
+        "django.urls",
+        "django.shortcuts",
+        "django.http",
+        "models"
+      ],
+      "line_start": 78,
+      "line_end": 81,
+      "metadata": {
+        "framework": "django"
+      }
+    },
+    "model|membersapp\\apps.py|MembersappConfig": {
+      "chunk_type": "model",
+      "file_path": "membersapp\\apps.py",
+      "class_name": "MembersappConfig",
+      "function_name": null,
+      "imports": [
+        "django.apps"
+      ],
+      "line_start": 4,
+      "line_end": 6,
+      "metadata": {
+        "framework": "django"
+      }
+    },
+    "code|membersapp\\forms.py|Signup": {
+      "chunk_type": "code",
+      "file_path": "membersapp\\forms.py",
+      "class_name": "Signup",
+      "function_name": null,
+      "imports": [
+        "typing",
+        "django.contrib.auth.forms",
+        "django.contrib.auth.models",
+        "django",
+        "Blogapp.models"
+      ],
+      "line_start": 7,
+      "line_end": 21,
+      "metadata": {
+        "framework": "django"
+      }
+    },
+    "code|membersapp\\forms.py|EditProfileForm": {
+      "chunk_type": "code",
+      "file_path": "membersapp\\forms.py",
+      "class_name": "EditProfileForm",
+      "function_name": null,
+      "imports": [
+        "typing",
+        "django.contrib.auth.forms",
+        "django.contrib.auth.models",
+        "django",
+        "Blogapp.models"
+      ],
+      "line_start": 23,
+      "line_end": 36,
+      "metadata": {
+        "framework": "django"
+      }
+    },
+    "code|membersapp\\forms.py|CreateProfileForm": {
+      "chunk_type": "code",
+      "file_path": "membersapp\\forms.py",
+      "class_name": "CreateProfileForm",
+      "function_name": null,
+      "imports": [
+        "typing",
+        "django.contrib.auth.forms",
+        "django.contrib.auth.models",
+        "django",
+        "Blogapp.models"
+      ],
+      "line_start": 38,
+      "line_end": 48,
+      "metadata": {
+        "framework": "django"
+      }
+    },
+    "code|membersapp\\forms.py|Meta": {
+      "chunk_type": "code",
+      "file_path": "membersapp\\forms.py",
+      "class_name": "Meta",
+      "function_name": null,
+      "imports": [
+        "typing",
+        "django.contrib.auth.forms",
+        "django.contrib.auth.models",
+        "django",
+        "Blogapp.models"
+      ],
+      "line_start": 39,
+      "line_end": 48,
+      "metadata": {
+        "framework": "django"
+      }
+    },
+    "code|membersapp\\forms.py|__init__": {
+      "chunk_type": "code",
+      "file_path": "membersapp\\forms.py",
+      "class_name": null,
+      "function_name": "__init__",
+      "imports": [
+        "typing",
+        "django.contrib.auth.forms",
+        "django.contrib.auth.models",
+        "django",
+        "Blogapp.models"
+      ],
+      "line_start": 33,
+      "line_end": 36,
+      "metadata": {
+        "framework": "django"
+      }
+    },
+    "model|membersapp\\views.py|CustomLoginView": {
+      "chunk_type": "model",
+      "file_path": "membersapp\\views.py",
+      "class_name": "CustomLoginView",
+      "function_name": null,
+      "imports": [
+        "django.db.models.base",
+        "django.views",
+        "django.urls",
+        "forms",
+        "django.contrib.auth",
+        "django.shortcuts",
+        "forms",
+        "django.shortcuts",
+        "Blogapp.models",
+        "django.shortcuts",
+        "django.contrib.auth.views",
+        "django.contrib.auth.forms",
+        "django.contrib.auth.models",
+        "django.contrib.auth.mixins",
+        "django.contrib.auth",
+        "django.contrib",
+        "Blogapp.models"
+      ],
+      "line_start": 19,
+      "line_end": 26,
+      "metadata": {
+        "framework": "django"
+      }
+    },
+    "model|membersapp\\views.py|change_password": {
+      "chunk_type": "model",
+      "file_path": "membersapp\\views.py",
+      "class_name": null,
+      "function_name": "change_password",
+      "imports": [
+        "django.db.models.base",
+        "django.views",
+        "django.urls",
+        "forms",
+        "django.contrib.auth",
+        "django.shortcuts",
+        "forms",
+        "django.shortcuts",
+        "Blogapp.models",
+        "django.shortcuts",
+        "django.contrib.auth.views",
+        "django.contrib.auth.forms",
+        "django.contrib.auth.models",
+        "django.contrib.auth.mixins",
+        "django.contrib.auth",
+        "django.contrib",
+        "Blogapp.models"
+      ],
+      "line_start": 28,
+      "line_end": 38,
+      "metadata": {
+        "framework": "django"
+      }
+    },
+    "model|membersapp\\views.py|Editprofilepage": {
+      "chunk_type": "model",
+      "file_path": "membersapp\\views.py",
+      "class_name": "Editprofilepage",
+      "function_name": null,
+      "imports": [
+        "django.db.models.base",
+        "django.views",
+        "django.urls",
+        "forms",
+        "django.contrib.auth",
+        "django.shortcuts",
+        "forms",
+        "django.shortcuts",
+        "Blogapp.models",
+        "django.shortcuts",
+        "django.contrib.auth.views",
+        "django.contrib.auth.forms",
+        "django.contrib.auth.models",
+        "django.contrib.auth.mixins",
+        "django.contrib.auth",
+        "django.contrib",
+        "Blogapp.models"
+      ],
+      "line_start": 40,
+      "line_end": 44,
+      "metadata": {
+        "framework": "django"
+      }
+    },
+    "model|membersapp\\views.py|User_Register": {
+      "chunk_type": "model",
+      "file_path": "membersapp\\views.py",
+      "class_name": "User_Register",
+      "function_name": null,
+      "imports": [
+        "django.db.models.base",
+        "django.views",
+        "django.urls",
+        "forms",
+        "django.contrib.auth",
+        "django.shortcuts",
+        "forms",
+        "django.shortcuts",
+        "Blogapp.models",
+        "django.shortcuts",
+        "django.contrib.auth.views",
+        "django.contrib.auth.forms",
+        "django.contrib.auth.models",
+        "django.contrib.auth.mixins",
+        "django.contrib.auth",
+        "django.contrib",
+        "Blogapp.models"
+      ],
+      "line_start": 47,
+      "line_end": 53,
+      "metadata": {
+        "framework": "django"
+      }
+    },
+    "model|membersapp\\views.py|logoutview": {
+      "chunk_type": "model",
+      "file_path": "membersapp\\views.py",
+      "class_name": null,
+      "function_name": "logoutview",
+      "imports": [
+        "django.db.models.base",
+        "django.views",
+        "django.urls",
+        "forms",
+        "django.contrib.auth",
+        "django.shortcuts",
+        "forms",
+        "django.shortcuts",
+        "Blogapp.models",
+        "django.shortcuts",
+        "django.contrib.auth.views",
+        "django.contrib.auth.forms",
+        "django.contrib.auth.models",
+        "django.contrib.auth.mixins",
+        "django.contrib.auth",
+        "django.contrib",
+        "Blogapp.models"
+      ],
+      "line_start": 55,
+      "line_end": 57,
+      "metadata": {
+        "framework": "django"
+      }
+    },
+    "model|membersapp\\views.py|CreateProfile": {
+      "chunk_type": "model",
+      "file_path": "membersapp\\views.py",
+      "class_name": "CreateProfile",
+      "function_name": null,
+      "imports": [
+        "django.db.models.base",
+        "django.views",
+        "django.urls",
+        "forms",
+        "django.contrib.auth",
+        "django.shortcuts",
+        "forms",
+        "django.shortcuts",
+        "Blogapp.models",
+        "django.shortcuts",
+        "django.contrib.auth.views",
+        "django.contrib.auth.forms",
+        "django.contrib.auth.models",
+        "django.contrib.auth.mixins",
+        "django.contrib.auth",
+        "django.contrib",
+        "Blogapp.models"
+      ],
+      "line_start": 60,
+      "line_end": 68,
+      "metadata": {
+        "framework": "django"
+      }
+    },
+    "model|membersapp\\views.py|UpdateProfile": {
+      "chunk_type": "model",
+      "file_path": "membersapp\\views.py",
+      "class_name": "UpdateProfile",
+      "function_name": null,
+      "imports": [
+        "django.db.models.base",
+        "django.views",
+        "django.urls",
+        "forms",
+        "django.contrib.auth",
+        "django.shortcuts",
+        "forms",
+        "django.shortcuts",
+        "Blogapp.models",
+        "django.shortcuts",
+        "django.contrib.auth.views",
+        "django.contrib.auth.forms",
+        "django.contrib.auth.models",
+        "django.contrib.auth.mixins",
+        "django.contrib.auth",
+        "django.contrib",
+        "Blogapp.models"
+      ],
+      "line_start": 71,
+      "line_end": 77,
+      "metadata": {
+        "framework": "django"
+      }
+    },
+    "model|membersapp\\views.py|ProfilePage": {
+      "chunk_type": "model",
+      "file_path": "membersapp\\views.py",
+      "class_name": "ProfilePage",
+      "function_name": null,
+      "imports": [
+        "django.db.models.base",
+        "django.views",
+        "django.urls",
+        "forms",
+        "django.contrib.auth",
+        "django.shortcuts",
+        "forms",
+        "django.shortcuts",
+        "Blogapp.models",
+        "django.shortcuts",
+        "django.contrib.auth.views",
+        "django.contrib.auth.forms",
+        "django.contrib.auth.models",
+        "django.contrib.auth.mixins",
+        "django.contrib.auth",
+        "django.contrib",
+        "Blogapp.models"
+      ],
+      "line_start": 79,
+      "line_end": 92,
+      "metadata": {
+        "framework": "django"
+      }
+    },
+    "model|membersapp\\views.py|get_success_url": {
+      "chunk_type": "model",
+      "file_path": "membersapp\\views.py",
+      "class_name": null,
+      "function_name": "get_success_url",
+      "imports": [
+        "django.db.models.base",
+        "django.views",
+        "django.urls",
+        "forms",
+        "django.contrib.auth",
+        "django.shortcuts",
+        "forms",
+        "django.shortcuts",
+        "Blogapp.models",
+        "django.shortcuts",
+        "django.contrib.auth.views",
+        "django.contrib.auth.forms",
+        "django.contrib.auth.models",
+        "django.contrib.auth.mixins",
+        "django.contrib.auth",
+        "django.contrib",
+        "Blogapp.models"
+      ],
+      "line_start": 22,
+      "line_end": 26,
+      "metadata": {
+        "framework": "django"
+      }
+    },
+    "model|membersapp\\views.py|form_valid": {
+      "chunk_type": "model",
+      "file_path": "membersapp\\views.py",
+      "class_name": null,
+      "function_name": "form_valid",
+      "imports": [
+        "django.db.models.base",
+        "django.views",
+        "django.urls",
+        "forms",
+        "django.contrib.auth",
+        "django.shortcuts",
+        "forms",
+        "django.shortcuts",
+        "Blogapp.models",
+        "django.shortcuts",
+        "django.contrib.auth.views",
+        "django.contrib.auth.forms",
+        "django.contrib.auth.models",
+        "django.contrib.auth.mixins",
+        "django.contrib.auth",
+        "django.contrib",
+        "Blogapp.models"
+      ],
+      "line_start": 66,
+      "line_end": 68,
+      "metadata": {
+        "framework": "django"
+      }
+    },
+    "model|membersapp\\views.py|get_object": {
+      "chunk_type": "model",
+      "file_path": "membersapp\\views.py",
+      "class_name": null,
+      "function_name": "get_object",
+      "imports": [
+        "django.db.models.base",
+        "django.views",
+        "django.urls",
+        "forms",
+        "django.contrib.auth",
+        "django.shortcuts",
+        "forms",
+        "django.shortcuts",
+        "Blogapp.models",
+        "django.shortcuts",
+        "django.contrib.auth.views",
+        "django.contrib.auth.forms",
+        "django.contrib.auth.models",
+        "django.contrib.auth.mixins",
+        "django.contrib.auth",
+        "django.contrib",
+        "Blogapp.models"
+      ],
+      "line_start": 76,
+      "line_end": 77,
+      "metadata": {
+        "framework": "django"
+      }
+    },
+    "model|membersapp\\views.py|get_context_data": {
+      "chunk_type": "model",
+      "file_path": "membersapp\\views.py",
+      "class_name": null,
+      "function_name": "get_context_data",
+      "imports": [
+        "django.db.models.base",
+        "django.views",
+        "django.urls",
+        "forms",
+        "django.contrib.auth",
+        "django.shortcuts",
+        "forms",
+        "django.shortcuts",
+        "Blogapp.models",
+        "django.shortcuts",
+        "django.contrib.auth.views",
+        "django.contrib.auth.forms",
+        "django.contrib.auth.models",
+        "django.contrib.auth.mixins",
+        "django.contrib.auth",
+        "django.contrib",
+        "Blogapp.models"
+      ],
+      "line_start": 83,
+      "line_end": 92,
+      "metadata": {
+        "framework": "django"
+      }
+    },
+    "model|Blogapp\\migrations\\0001_initial.py|Migration": {
+      "chunk_type": "model",
+      "file_path": "Blogapp\\migrations\\0001_initial.py",
+      "class_name": "Migration",
+      "function_name": null,
+      "imports": [
+        "django.db.models.deletion",
+        "django.conf",
+        "django.db"
+      ],
+      "line_start": 8,
+      "line_end": 26,
+      "metadata": {
+        "framework": "django"
+      }
+    },
+    "code|Blogapp\\migrations\\0002_post_title_tag.py|Migration": {
+      "chunk_type": "code",
+      "file_path": "Blogapp\\migrations\\0002_post_title_tag.py",
+      "class_name": "Migration",
+      "function_name": null,
+      "imports": [
+        "django.db"
+      ],
+      "line_start": 6,
+      "line_end": 18,
+      "metadata": {
+        "framework": "django"
+      }
+    },
+    "code|Blogapp\\migrations\\0003_post_post_date_alter_post_title_tag.py|Migration": {
+      "chunk_type": "code",
+      "file_path": "Blogapp\\migrations\\0003_post_post_date_alter_post_title_tag.py",
+      "class_name": "Migration",
+      "function_name": null,
+      "imports": [
+        "django.utils.timezone",
+        "django.db"
+      ],
+      "line_start": 7,
+      "line_end": 25,
+      "metadata": {
+        "framework": "django"
+      }
+    },
+    "code|Blogapp\\migrations\\0004_category_post_category.py|Migration": {
+      "chunk_type": "code",
+      "file_path": "Blogapp\\migrations\\0004_category_post_category.py",
+      "class_name": "Migration",
+      "function_name": null,
+      "imports": [
+        "django.db"
+      ],
+      "line_start": 6,
+      "line_end": 25,
+      "metadata": {
+        "framework": "django"
+      }
+    },
+    "code|Blogapp\\migrations\\0005_alter_post_category.py|Migration": {
+      "chunk_type": "code",
+      "file_path": "Blogapp\\migrations\\0005_alter_post_category.py",
+      "class_name": "Migration",
+      "function_name": null,
+      "imports": [
+        "django.db"
+      ],
+      "line_start": 6,
+      "line_end": 18,
+      "metadata": {
+        "framework": "django"
+      }
+    },
+    "code|Blogapp\\migrations\\0006_post_likes.py|Migration": {
+      "chunk_type": "code",
+      "file_path": "Blogapp\\migrations\\0006_post_likes.py",
+      "class_name": "Migration",
+      "function_name": null,
+      "imports": [
+        "django.conf",
+        "django.db"
+      ],
+      "line_start": 7,
+      "line_end": 20,
+      "metadata": {
+        "framework": "django"
+      }
+    },
+    "code|Blogapp\\migrations\\0007_alter_post_body.py|Migration": {
+      "chunk_type": "code",
+      "file_path": "Blogapp\\migrations\\0007_alter_post_body.py",
+      "class_name": "Migration",
+      "function_name": null,
+      "imports": [
+        "django_quill.fields",
+        "django.db"
+      ],
+      "line_start": 7,
+      "line_end": 19,
+      "metadata": {
+        "framework": "django"
+      }
+    },
+    "code|Blogapp\\migrations\\0008_alter_post_body.py|Migration": {
+      "chunk_type": "code",
+      "file_path": "Blogapp\\migrations\\0008_alter_post_body.py",
+      "class_name": "Migration",
+      "function_name": null,
+      "imports": [
+        "django.db"
+      ],
+      "line_start": 6,
+      "line_end": 18,
+      "metadata": {
+        "framework": "django"
+      }
+    },
+    "code|Blogapp\\migrations\\0009_post_snippet.py|Migration": {
+      "chunk_type": "code",
+      "file_path": "Blogapp\\migrations\\0009_post_snippet.py",
+      "class_name": "Migration",
+      "function_name": null,
+      "imports": [
+        "django.db"
+      ],
+      "line_start": 6,
+      "line_end": 19,
+      "metadata": {
+        "framework": "django"
+      }
+    },
+    "code|Blogapp\\migrations\\0010_post_header_image.py|Migration": {
+      "chunk_type": "code",
+      "file_path": "Blogapp\\migrations\\0010_post_header_image.py",
+      "class_name": "Migration",
+      "function_name": null,
+      "imports": [
+        "django.db"
+      ],
+      "line_start": 6,
+      "line_end": 18,
+      "metadata": {
+        "framework": "django"
+      }
+    },
+    "model|Blogapp\\migrations\\0011_profile.py|Migration": {
+      "chunk_type": "model",
+      "file_path": "Blogapp\\migrations\\0011_profile.py",
+      "class_name": "Migration",
+      "function_name": null,
+      "imports": [
+        "django.db.models.deletion",
+        "django.conf",
+        "django.db"
+      ],
+      "line_start": 8,
+      "line_end": 24,
+      "metadata": {
+        "framework": "django"
+      }
+    },
+    "code|Blogapp\\migrations\\0012_profile_instagram_profile_facebook_and_more.py|Migration": {
+      "chunk_type": "code",
+      "file_path": "Blogapp\\migrations\\0012_profile_instagram_profile_facebook_and_more.py",
+      "class_name": "Migration",
+      "function_name": null,
+      "imports": [
+        "django.db"
+      ],
+      "line_start": 6,
+      "line_end": 33,
+      "metadata": {
+        "framework": "django"
+      }
+    },
+    "code|Blogapp\\migrations\\0013_alter_post_body_alter_profile_profile_pic.py|Migration": {
+      "chunk_type": "code",
+      "file_path": "Blogapp\\migrations\\0013_alter_post_body_alter_profile_profile_pic.py",
+      "class_name": "Migration",
+      "function_name": null,
+      "imports": [
+        "tinymce.models",
+        "django.db"
+      ],
+      "line_start": 7,
+      "line_end": 24,
+      "metadata": {
+        "framework": "django"
+      }
+    },
+    "code|Blogapp\\migrations\\0014_alter_profile_bio.py|Migration": {
+      "chunk_type": "code",
+      "file_path": "Blogapp\\migrations\\0014_alter_profile_bio.py",
+      "class_name": "Migration",
+      "function_name": null,
+      "imports": [
+        "django.db"
+      ],
+      "line_start": 6,
+      "line_end": 18,
+      "metadata": {
+        "framework": "django"
+      }
+    },
+    "code|Blogapp\\migrations\\0015_alter_profile_profile_pic.py|Migration": {
+      "chunk_type": "code",
+      "file_path": "Blogapp\\migrations\\0015_alter_profile_profile_pic.py",
+      "class_name": "Migration",
+      "function_name": null,
+      "imports": [
+        "django.db"
+      ],
+      "line_start": 6,
+      "line_end": 18,
+      "metadata": {
+        "framework": "django"
+      }
+    }
+  },
+  "reverse_dependencies": {},
+  "folder_graphs": {
+    "Blogapp": {
+      "GET|/search/": {
+        "method": "GET",
+        "path": "/search/"
+      },
+      "GET|/about_us/": {
+        "method": "GET",
+        "path": "/about_us/"
+      },
+      "GET|": {
+        "method": "GET",
+        "path": ""
+      },
+      "GET|/article/<int:pk>": {
+        "method": "GET",
+        "path": "/article/<int:pk>"
+      },
+      "GET|/home/": {
+        "method": "GET",
+        "path": "/home/"
+      },
+      "GET|/post/": {
+        "method": "GET",
+        "path": "/post/"
+      },
+      "GET|/update/<int:pk>": {
+        "method": "GET",
+        "path": "/update/<int:pk>"
+      },
+      "GET|/delete/<int:pk>/remove": {
+        "method": "GET",
+        "path": "/delete/<int:pk>/remove"
+      },
+      "GET|/like/<int:pk>": {
+        "method": "GET",
+        "path": "/like/<int:pk>"
+      }
+    },
+    "membersapp": {
+      "GET|/password/": {
+        "method": "GET",
+        "path": "/password/"
+      },
+      "GET|/register/": {
+        "method": "GET",
+        "path": "/register/"
+      },
+      "GET|/login/": {
+        "method": "GET",
+        "path": "/login/"
+      },
+      "GET|/change_password/": {
+        "method": "GET",
+        "path": "/change_password/"
+      },
+      "GET|/create-profile/": {
+        "method": "GET",
+        "path": "/create-profile/"
+      },
+      "GET|/logout_user/": {
+        "method": "GET",
+        "path": "/logout_user/"
+      },
+      "GET|/Edit_Profile/": {
+        "method": "GET",
+        "path": "/Edit_Profile/"
+      },
+      "GET|/<int:pk>/edit_profile_page": {
+        "method": "GET",
+        "path": "/<int:pk>/edit_profile_page"
+      },
+      "GET|/<int:pk>/profile/": {
+        "method": "GET",
+        "path": "/<int:pk>/profile/"
+      }
+    }
+  }
+}
